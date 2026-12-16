@@ -4,12 +4,15 @@
 
 以下页码为书内印刷页码，不是 PDF 文件页码。原文件为扫描件，规则经中文 OCR 提炼；遇到疑似错字、异常数字或规则冲突时须回看原页，不得把 OCR 结果当作无误差文本。
 
+**来源范围**：当前完整溯源对象只有用户提供的《龙头战法与波段趋势（新书）》。仓库未收录《野人哥交易实战笔记》的完整原文、独立页码映射或截图，因此不得宣称已完成两本书融合。`references/selection.md` 的“市场总龙—板块—个股三级联动”和 `references/signals.md` 的“次日强预期与总龙过滤”属于基于新书规则的实战整合，不是原书逐字条目。
+
 | 内容 | 书页 | 对应规则文件 |
 |---|---:|---|
 | 市场本质、系统与心理偏差 | 004～009 | `SKILL.md`、`references/discipline.md` |
 | 模式三支柱、预期管理、仓位与资金曲线 | 012～018 | `references/discipline.md` |
 | 吸筹/洗盘/拉升/出货、量价九组合、突破与承接 | 020～028 | `references/signals.md` |
 | 情绪周期、主线五步、真龙与角色定位 | 030～042 | `references/cycle.md`、`references/selection.md` |
+| 总龙—板块—个股三级联动（实战整合） | 030～042、130～131、164 的规则综合 | `references/selection.md`、`references/signals.md` |
 | 波段买点、首分歧、弱转强、B 点、涨停回踩 | 044～050 | `references/signals.md` |
 | 止损、移动保本、盈亏比、仓位公式、极端行情 | 052～058 | `references/discipline.md` |
 | 纠错与六步复盘 | 060～064 | `references/discipline.md` |
